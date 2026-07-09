@@ -1,0 +1,3 @@
+import pywhatkit as py
+py.sendwhatmsg('+2347088441454','Eeeeeyah\n Whose powerbank is that',8,38,120)
+py.press('enter')

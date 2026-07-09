@@ -1,0 +1,5 @@
+dim var
+do until var = 6
+var = msgbox("Are you in a Relationship?", 4+16, "PC HACKED")
+loop
+a = msgbox("Hahahahahahahahahaha. I knew it", 0+64, "PC HACKED")
